@@ -4,6 +4,7 @@
   "summary": "Folderhug now includes an Unraid Docker template.",
   "highlights": [
     "Choose a separate Unraid share or folder for server downloads.",
-    "The Unraid install guide covers directory permissions, owner setup, and keeping saved source passwords across updates."
+    "The Unraid install guide covers directory permissions, owner setup, and keeping saved source passwords across updates.",
+    "Updated Go and its network library to include HTTP security fixes."
   ]
 }
