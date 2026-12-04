@@ -23,5 +23,5 @@
   <Config Name="Credential keys" Target="/keys" Default="/mnt/user/appdata/folderhug/keys" Mode="rw" Description="Private key for saved source passwords. Keep the original key with this installation." Type="Path" Display="always" Required="true" Mask="false"/>
   <Config Name="Server downloads" Target="/downloads" Default="/mnt/user/downloads/folderhug" Mode="rw" Description="Completed server downloads and temporary files for queued transfers. Choose a directory with room for both." Type="Path" Display="always" Required="true" Mask="false"/>
   <Config Name="Thumbnail cache" Target="/cache" Default="/mnt/user/appdata/folderhug/cache" Mode="rw" Description="Cached image thumbnails. Folderhug can rebuild them." Type="Path" Display="always" Required="true" Mask="false"/>
-  <Config Name="Public URL" Target="FOLDERHUG_PUBLIC_URL" Default="" Description="Leave empty for LAN IP access. For a custom hostname, enter the exact browser origin, including any nonstandard port." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Public URL" Target="FOLDERHUG_PUBLIC_URL" Default="" Mode="" Description="Leave empty for LAN IP access. For a custom hostname, enter the exact browser origin, including any nonstandard port." Type="Variable" Display="advanced" Required="false" Mask="false"/>
 </Container>
