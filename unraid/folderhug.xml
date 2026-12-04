@@ -1,0 +1,27 @@
+<Container version="2">
+  <Name>Folderhug</Name>
+  <Repository>ghcr.io/themartz90/folderhug:latest</Repository>
+  <Registry>https://github.com/themartz90/folderhug/pkgs/container/folderhug</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <ExtraParams>--read-only --cap-drop ALL --security-opt no-new-privileges --tmpfs /tmp:size=64m,mode=1777 --memory 512m --pids-limit 128 --stop-timeout 25 --health-cmd 'folderhug healthcheck' --health-interval 30s --health-timeout 3s --health-retries 3 --health-start-period 10s</ExtraParams>
+  <Icon>https://raw.githubusercontent.com/themartz90/folderhug/main/web/public/brand/folderhug-mark.svg</Icon>
+  <WebUI>http://[IP]:[PORT:8080]</WebUI>
+  <Overview>Browse and search HTTP directory listings, preview files, and download them to your browser or Unraid server. Folderhug leaves the source files unchanged.</Overview>
+  <Category>Downloaders: Tools:Utilities</Category>
+  <Requires>Linux amd64. Before applying the template, prepare four host directories writable by UID/GID 10001. See the install guide. Create the owner account on a trusted LAN before sharing the address.</Requires>
+  <Support>https://github.com/themartz90/folderhug/issues</Support>
+  <Project>https://github.com/themartz90/folderhug</Project>
+  <TemplateURL>https://raw.githubusercontent.com/themartz90/folderhug/main/unraid/folderhug.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/themartz90/folderhug/main/unraid/README.md</ReadMe>
+  <License>MIT</License>
+  <Screenshot>https://raw.githubusercontent.com/themartz90/folderhug/main/docs/assets/screenshots/details-light.png</Screenshot>
+
+  <Config Name="Web UI port" Target="8080" Default="48321" Mode="tcp" Description="Host port for Folderhug. Choose another if this port is in use." Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/folderhug/data" Mode="rw" Description="Owner account, profiles, index, and queue. Keep this directory when updating." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Credential keys" Target="/keys" Default="/mnt/user/appdata/folderhug/keys" Mode="rw" Description="Private key for saved source passwords. Keep the original key with this installation." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Server downloads" Target="/downloads" Default="/mnt/user/downloads/folderhug" Mode="rw" Description="Completed server downloads and temporary files for queued transfers. Choose a directory with room for both." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Thumbnail cache" Target="/cache" Default="/mnt/user/appdata/folderhug/cache" Mode="rw" Description="Cached image thumbnails. Folderhug can rebuild them." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Public URL" Target="FOLDERHUG_PUBLIC_URL" Default="" Description="Leave empty for LAN IP access. For a custom hostname, enter the exact browser origin, including any nonstandard port." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+</Container>

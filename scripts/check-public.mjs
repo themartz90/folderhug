@@ -14,11 +14,10 @@ const privateValues = existsSync('.env') ? readFileSync('.env', 'utf8').split(/\
 const allowedRoots = new Set(['.github', 'api', 'cmd', 'docs', 'examples', 'internal', 'scripts', 'tests', 'web']);
 const allowedFiles = new Set(['.dockerignore', '.gitattributes', '.gitignore', '.node-version',
   'CONTRIBUTING.md', 'Dockerfile', 'LICENSE', 'README.md', 'SECURITY.md', 'go.mod', 'go.sum',
-  'compose.yaml', 'compose.build.yaml', 'VERSION']);
+  'compose.yaml', 'compose.build.yaml', 'VERSION', 'ca_profile.xml', 'unraid/folderhug.xml', 'unraid/README.md']);
 
 for (const file of files) {
-  if ((!file.includes('/') && !allowedFiles.has(file)) ||
-      (file.includes('/') && !allowedRoots.has(file.split('/')[0])) ||
+  if ((!allowedFiles.has(file) && !(file.includes('/') && allowedRoots.has(file.split('/')[0]))) ||
       /(^|\/)(AGENTS\.md|\.env(?:\..*)?|node_modules|dist|test-results|playwright-report|private|\.local)(\/|$)/.test(file) ||
       /\.(db(?:-wal|-shm)?|sqlite(?:-wal|-shm)?|log|part|pem|key|pfx|p12)$/i.test(file) ||
       /^docs\/(PROJECT_PLAN|EXECUTION_PLAN|FRONTEND_SPEC|DESIGN_PREVIEW|REVIEW_HANDOFF|C8_)/.test(file) ||

@@ -21,6 +21,10 @@ Default Amber in light and dark mode, using synthetic files and illustrations. T
 | [![Light mode details view with selected files and download actions](docs/assets/screenshots/details-light.png)](docs/assets/screenshots/details-light.png) | [![Dark mode details view with selected files and download actions](docs/assets/screenshots/details-dark.png)](docs/assets/screenshots/details-dark.png) |
 | [![Light mode grid view with image thumbnails and filtering](docs/assets/screenshots/grid-light.png)](docs/assets/screenshots/grid-light.png) | [![Dark mode grid view with image thumbnails and filtering](docs/assets/screenshots/grid-dark.png)](docs/assets/screenshots/grid-dark.png) |
 
+## Install on Unraid
+
+The [Unraid install guide](unraid/README.md) covers the Docker template, host directory permissions, and first-run owner setup.
+
 ## Install with Docker Compose
 
 On a Linux host with Docker Compose, download the Compose file:
