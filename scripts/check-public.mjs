@@ -14,7 +14,7 @@ const privateValues = existsSync('.env') ? readFileSync('.env', 'utf8').split(/\
 const allowedRoots = new Set(['.github', 'api', 'cmd', 'docs', 'examples', 'internal', 'scripts', 'tests', 'web']);
 const allowedFiles = new Set(['.dockerignore', '.gitattributes', '.gitignore', '.node-version',
   'CONTRIBUTING.md', 'Dockerfile', 'LICENSE', 'README.md', 'SECURITY.md', 'go.mod', 'go.sum',
-  'compose.yaml', 'compose.build.yaml', 'VERSION', 'ca_profile.xml', 'unraid/folderhug.xml', 'unraid/README.md']);
+  'compose.yaml', 'compose.build.yaml', 'VERSION', 'ca_profile.xml', 'unraid/folderhug.xml', 'unraid/folderhug.png', 'unraid/README.md']);
 
 for (const file of files) {
   if ((!allowedFiles.has(file) && !(file.includes('/') && allowedRoots.has(file.split('/')[0]))) ||

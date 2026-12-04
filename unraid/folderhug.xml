@@ -6,7 +6,7 @@
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
   <ExtraParams>--read-only --cap-drop ALL --security-opt no-new-privileges --tmpfs /tmp:size=64m,mode=1777 --memory 512m --pids-limit 128 --stop-timeout 25 --health-cmd 'folderhug healthcheck' --health-interval 30s --health-timeout 3s --health-retries 3 --health-start-period 10s</ExtraParams>
-  <Icon>https://raw.githubusercontent.com/themartz90/folderhug/main/web/public/brand/folderhug-mark.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/themartz90/folderhug/main/unraid/folderhug.png</Icon>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
   <Overview>Browse and search HTTP directory listings, preview files, and download them to your browser or Unraid server. Folderhug leaves the source files unchanged.</Overview>
   <Category>Downloaders: Tools:Utilities</Category>

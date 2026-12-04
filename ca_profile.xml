@@ -1,5 +1,5 @@
 <CommunityApplications>
   <Profile>This repository contains Folderhug and its Unraid Docker template. For setup help or bug reports, use the Folderhug issue tracker on GitHub.</Profile>
-  <Icon>https://raw.githubusercontent.com/themartz90/folderhug/main/web/public/brand/folderhug-mark.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/themartz90/folderhug/main/unraid/folderhug.png</Icon>
   <WebPage>https://github.com/themartz90/folderhug</WebPage>
 </CommunityApplications>
